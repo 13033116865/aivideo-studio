@@ -1,0 +1,67 @@
+{
+  "月球": {
+    "文件": {
+      "代码库/启动.command": "cf5e85641b07180a129d3c7d6a140ac20977186fc825eaa56ee2e60c05db65b6",
+      "代码库/工作室.py": "d5ebf24aecbe9c6ec0f85af8cc4a816d3d6ed4ad0fe090663772f896c605c514",
+      "代码库/生产角色.py": "5777f670276be2e88fa9f11b87bbdfea7fb8d56e10081f75fa2e9c311bd76728",
+      "代码库/资料库.json": "2047f2fff2c8eaacbb11719f4f3b6c855d2a656fb549119f59f431ed231c45ed"
+    }
+  },
+  "四季": {
+    "文件": {
+      "跨主题验证/运行.command": "483b8237051d765b1c6b48f5ecad5f0ab67547e5f4e435144ad2f1e4af995e08",
+      "跨主题验证/候选程序/入口.py": "b1b71b8127c90f0cb5b7f5aaf1edc30e6360c443e54f45d2ce0729dfe9f437c1",
+      "跨主题验证/候选程序/调度.py": "d61bf1b65c6cfd00b8d8497d6e9f0a944a49d760a7f87396e1723d177b3d22ab",
+      "跨主题验证/候选程序/基础.py": "a5a4225bdc75ffb9feb5f50b6f458d41ba66979f6ea92edfe3d4a6ea2adf18f6",
+      "跨主题验证/候选程序/核验.py": "fea0add1e3651325f29c03bcdce2398d46f2e466b4b1b574f4aa86baf8fc611e",
+      "跨主题验证/候选程序/核准依据.json": "13780979f278f879cb22f73e7d32486b50482ed88850d84ed7dd17d3fc736e08",
+      "跨主题验证/候选程序/实验.py": "b6013c3dd7b54dc6cd50f149bbf60e8fddccfe6ec97ee85d5efd82e267bbd47a",
+      "跨主题验证/验收资料/开源项目.json": "66fa28bb62a0ec83cec0205432f6d24bcd3a9bc291b3a6e7bb48484f66e8079e",
+      "跨主题验证/验收资料/四季科普.json": "6a0a5cca9221fd877d85058f1c3a4489c3e2fd439bf71129cd8699eb130b0e9c",
+      "跨主题验证/验收资料/核验依据/来源摘录.json": "2f5f8bb572d537c3f4c764a761f79df9a65093a358b2da2b2cfbff7d77beaf2e"
+    }
+  },
+  "Requests": {
+    "文件": {
+      "跨主题验证/运行.command": "483b8237051d765b1c6b48f5ecad5f0ab67547e5f4e435144ad2f1e4af995e08",
+      "跨主题验证/候选程序/入口.py": "b1b71b8127c90f0cb5b7f5aaf1edc30e6360c443e54f45d2ce0729dfe9f437c1",
+      "跨主题验证/候选程序/调度.py": "d61bf1b65c6cfd00b8d8497d6e9f0a944a49d760a7f87396e1723d177b3d22ab",
+      "跨主题验证/候选程序/基础.py": "a5a4225bdc75ffb9feb5f50b6f458d41ba66979f6ea92edfe3d4a6ea2adf18f6",
+      "跨主题验证/候选程序/核验.py": "fea0add1e3651325f29c03bcdce2398d46f2e466b4b1b574f4aa86baf8fc611e",
+      "跨主题验证/候选程序/核准依据.json": "13780979f278f879cb22f73e7d32486b50482ed88850d84ed7dd17d3fc736e08",
+      "跨主题验证/候选程序/实验.py": "b6013c3dd7b54dc6cd50f149bbf60e8fddccfe6ec97ee85d5efd82e267bbd47a",
+      "跨主题验证/验收资料/开源项目.json": "66fa28bb62a0ec83cec0205432f6d24bcd3a9bc291b3a6e7bb48484f66e8079e",
+      "跨主题验证/验收资料/四季科普.json": "6a0a5cca9221fd877d85058f1c3a4489c3e2fd439bf71129cd8699eb130b0e9c",
+      "跨主题验证/验收资料/核验依据/来源摘录.json": "2f5f8bb572d537c3f4c764a761f79df9a65093a358b2da2b2cfbff7d77beaf2e"
+    }
+  },
+  "教育教学": {
+    "文件": {
+      "分类制作/教育教学/运行.command": "979fb6039fbc0381867b586bda8261293b6ea1a6024dfaf1151b520ce7ec82b3",
+      "分类制作/教育教学/程序/入口.py": "3242952e43ba8c3f6e698fb1dbe2a3cf7ec522c8699a08065ce1864b21bec284",
+      "分类制作/教育教学/程序/基础.py": "b94647bcc8414d1a30d42ebe0d04eefcbe20b11947bab05466d9487455f293e0",
+      "分类制作/教育教学/程序/教学.py": "a6f1dea8b71832071a7b39092325f3553894cac16056b7aa97f41692c1ad8117",
+      "分类制作/教育教学/校验.command": "87f564af4be29e47793e8c3db488611d2fa0c0b25dbdaef571f854c1b4badc83",
+      "分类制作/教育教学/只读校验/检查.py": "91b2e24ddb609c0d7fab8108b38caa7a7d1dc87d3b6829c83ad697621daed8c9"
+    }
+  },
+  "画中画": {
+    "文件": {
+      "分类制作/画中画/运行.command": "62b8f70c6ac9c308d5ea447d4b9869277b5ab5e146df726996c29b0027ee6abb",
+      "分类制作/画中画/程序/入口.py": "da584c719c0b77aab07b7d0383e49a298fd793349b3abbec3f878f4e67b8c68c",
+      "分类制作/画中画/程序/基础.py": "3537eb6bd01ee00ae76ee352401dfb3fce7613f53e25b608dc6608edc0adc084",
+      "分类制作/画中画/程序/调度.py": "f9e95e60a3c129ad8013fe8d5da65b1bb6a3c4d1d467b956a59b5733b140d15b",
+      "分类制作/画中画/程序/核权.py": "8aa99e9be2e91727bcae5455b0c2cc47bee7c5f4c674daf79c41f2b5f82422b1",
+      "分类制作/画中画/校验.command": "6f6fcf46e8c130d9e726800e8beb38ae9a5abf22e5ba0ccd4fec745ed28a32ef",
+      "分类制作/画中画/校验.py": "e23a89bf19ac20da993a4202505840b09b16133623326ae3adda7911aad96a20"
+    }
+  },
+  "企业宣传": {
+    "文件": {
+      "分类制作/企业宣传/运行.command": "17bf8c4bc61921ab34255dad22e73bb36d960d7b69cfc8fc3309d71cfa5790aa",
+      "分类制作/企业宣传/制作/入口.py": "f0b43f2220e8a1dacbdcda5955a5edb833282ce9e73a08214c011a9d33035d44",
+      "分类制作/企业宣传/制作/核权.py": "d082d140b358e4cd1b07791998d84f74541c238a93bd885c699f0bdd81b9a800"
+    },
+    "支持仅校验": true
+  }
+}

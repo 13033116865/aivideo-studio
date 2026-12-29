@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" type="image/svg+xml" href="/favicon.ico">
+<title>制作工作台 · AIVideo Studio</title>
+<link rel="stylesheet" href="/ui.css">
+<script defer src="/ui.js"></script>
+</head>
+<body>
+<header>
+ <button id="drawer" class="icon" aria-label="项目库" data-icon="menu"></button>
+ <div class="brand"><svg viewBox="0 0 36 34" aria-hidden="true" fill="currentColor"><path d="M2 9 7 1h7L9 9zm10 0 5-8h7l-5 8zm10 0 5-8h7l-5 8zM2 12h29v15a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4z"/><path d="M14 16v11l9-5.5z" fill="#101214"/></svg>AIVideo Studio</div>
+ <span class="headTitle">制作工作台</span><span id="env"></span>
+ <div class="spacer"></div><span id="live" role="status">正在连接</span>
+ <button class="icon" id="stop" title="停止本机服务" aria-label="停止本机服务" data-icon="power"></button>
+</header>
+<div id="connection" role="alert" hidden></div>
+<div id="shell" hidden>
+ <div id="shade" hidden></div>
+ <aside id="library">
+  <div class="row"><h2>项目库 <small id="count"></small></h2><button id="new" title="新建本机方案" class="primary small" data-icon="plus">新建</button></div>
+  <label id="searchBox"><span data-icon="search"></span><input type="search" id="search" placeholder="搜索项目或类型" aria-label="搜索项目或类型" autocomplete="off"></label>
+  <nav id="projects" aria-label="项目列表"></nav>
+  <footer><span data-icon="lock"></span>仅本人本机私用 · 非商业</footer>
+ </aside>
+ <main>
+  <div class="heading row">
+   <div class="min"><h1 id="name"></h1><div id="info" class="muted"></div></div>
+   <div class="actions">
+    <button id="check" data-icon="scan">只读预检</button>
+    <button class="icon" title="管理项目" aria-label="管理项目" id="manage" data-icon="more"></button>
+   </div>
+  </div>
+  <section class="player" aria-label="原片播放器">
+   <div id="screen">
+    <video preload="metadata" playsinline disablepictureinpicture disableremoteplayback></video>
+    <button id="bigplay" aria-label="播放原片" data-icon="play"></button>
+
+    <div id="videoFail" hidden><span>媒体不可用</span><button id="retry">重新加载</button></div>
+   </div>
+   <div class="deck">
+    <div class="seek"><progress id="progress" value="0" max="1"></progress><input type="range" min="0" step="0.01" value="0" id="seek" aria-label="原片进度"></div>
+    <div class="controls">
+     <button id="prev" class="icon" data-icon="prev" aria-label="上一镜"></button>
+     <button id="play" class="icon" data-icon="play" aria-label="播放"></button>
+     <button id="next" class="icon" data-icon="next" aria-label="下一镜"></button>
+     <time id="time"></time><div class="badge" data-icon="lock">原片</div><div class="spacer"></div>
+     <button id="speed" class="icon" title="切换播放速度">1×</button>
+     <button id="mute" class="icon" data-icon="volume" aria-label="静音"></button>
+     <button id="full" class="icon" data-icon="full" aria-label="全屏"></button>
+    </div>
+   </div>
+  </section>
+  <div class="row minor"><h3 data-icon="film">镜头时间线</h3><span id="index"></span></div>
+  <div id="strip" aria-label="原片镜头时间线"></div>
+  <div id="flow"></div>
+  <div class="boundary" id="boundary"></div>
+ </main>
+ <section id="panel">
+  <nav id="tabs" aria-label="工作区"></nav>
+  <div id="contents"></div>
+  <div id="bottom" hidden></div>
+ </section>
+</div>
+<div id="notice" role="status" hidden></div>
+<dialog id="dialog" aria-labelledby="dialogTitle">
+ <div class="row"><h2 id="dialogTitle"></h2><button id="close" class="icon" data-icon="close" aria-label="关闭"></button></div>
+ <div id="form"></div>
+ <p id="error" role="alert" hidden></p>
+</dialog>
+</body></html>

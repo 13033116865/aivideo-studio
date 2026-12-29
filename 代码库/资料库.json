@@ -1,0 +1,30 @@
+{
+  "主题": "月球同步自转",
+  "核验日期": "2026-12-26",
+  "来源": [
+    {
+      "编号": "甲",
+      "地址": "https://science.nasa.gov/moon/facts/",
+      "标题": "NASA · Moon Facts",
+      "证据": "The Moon is rotating at the same rate that it revolves around Earth",
+      "结论": "同步自转使月球大致保持同一半球朝向地球。"
+    },
+    {
+      "编号": "乙",
+      "地址": "https://eclipse.gsfc.nasa.gov/SEhelp/moonorbit.html",
+      "标题": "NASA GSFC · Orbit of the Moon",
+      "证据": "The lunar orbital period with respect to the stars (sidereal month) is 27.32166 days",
+      "结论": "相对恒星的平均公转周期为 27.32166 天。",
+      "恒星月": 27.32166
+    },
+    {
+      "编号": "丙",
+      "地址": "https://science.nasa.gov/moon/moon-phases/",
+      "标题": "NASA · Moon Phases",
+      "证据": "It takes about 27.3 days to complete a revolution, but 29.5 days to change",
+      "结论": "月相重复约需 29.5 天。轨道和观察角变化带来天平动。",
+      "朔望月": 29.5,
+      "补充": "the apparent rolling motion that changes our view of the Moon slightly over time"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; media-src file: blob:; img-src file:; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'; connect-src 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>五片人审 · 智能视频工作室</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3f5f3;color:#172f32;font:14px/1.5 -apple-system,"PingFang SC",sans-serif}main{max-width:1410px;margin:auto;padding:20px 3vw 45px}header,.row,nav,.flex,footer{display:flex;align-items:center;gap:9px;flex-wrap:wrap}header,.row{justify-content:space-between}h1,h2,h3,p{margin:0}h1{font-size:23px}h2{font-size:19px}h3{font-size:15px}small,.muted,summary{font-size:13px;color:#4f6867}button,.btn,input,select,textarea{font:inherit;color:inherit;padding:7px 10px;border-radius:8px;border:1px solid #cfdad6;min-width:0;background:white}button,.btn,a,summary,select{cursor:pointer}button:hover,.btn:hover,button.active{background:#e4f3ed;border-color:#258273}button.active,.primary,.primary:hover{background:#106459;color:white}button:disabled{opacity:.55;cursor:default}a{color:#08695a;text-underline-offset:3px}nav{margin:16px 0}nav button{flex:1;display:flex;align-items:center;gap:10px;text-align:left;font-weight:600}nav img{width:56px;border-radius:5px}nav small{display:block;font-weight:400;color:inherit;font-size:12px}article{display:grid;grid-template-columns:1.17fr 1fr;align-items:start;gap:16px}section{background:#fff;border:1px solid #dbe4e0;border-radius:16px;padding:17px;min-width:0}video{width:100%;aspect-ratio:16/9;display:block;background:#112329;border-radius:10px;margin:11px 0;max-height:48vh}#shots{display:flex;gap:6px;overflow:auto;padding:7px 0}#shots button{font-size:12px;min-width:80px;flex:1;padding:4px;font-variant-numeric:tabular-nums}#shots img{width:100%;aspect-ratio:16/9;border-radius:4px;display:block;margin-bottom:3px}.box,details{padding:10px 12px;background:#f0f5f3;border-radius:8px;margin:10px 0;overflow-wrap:anywhere}.warm{background:#fff3db;color:#824600}.score{font-size:27px;font-variant-numeric:tabular-nums;color:#08695a}.line{display:grid;grid-template-columns:108px 53px 1fr 79px;gap:6px;margin:8px 0;align-items:center}.line input,.line select{width:100%;padding:8px 6px}.line b{font-size:13px}.line small{font-weight:400}.wide{width:100%}.grow{flex:1}.num{text-align:center}.short{font-size:12px;padding:4px 7px}.note{padding:6px 0;overflow-wrap:anywhere}.stack{display:grid;gap:8px}label{cursor:pointer}input[type=checkbox]{accent-color:#096a5b}#status{font-weight:600}#time{font-variant-numeric:tabular-nums}#msg{color:#804a0c}#result{margin-top:12px}footer{margin-top:12px}#work button{margin:3px}#work p{margin:6px 0}#json{font:12px monospace;height:115px}#path{user-select:all}input:invalid{border-color:#b33}progress{width:100%;accent-color:#106459;height:6px}#tools{margin-top:12px}
+@media(max-width:1060px){article{grid-template-columns:1fr 1fr}nav img{display:none}.line{grid-template-columns:99px 45px 1fr 71px}.line select{font-size:12px}}
+@media(max-width:850px){article{display:block}section{margin-bottom:12px}nav button{min-width:110px}main{padding:12px}section{padding:12px}.line{grid-template-columns:1fr 55px 85px;border-bottom:1px solid #eef3f0;padding-bottom:6px}.line input.why{grid-area:2/1/3/4}}
+</style>
+<main>
+<header><div><h1>五片人审 <small>　智能视频工作室</small></h1><p class="muted">仅本人本机非商业私用 · 离线草稿，不写正式记录，不发布</p></div>
+<div class="flex"><button id="store">暂存本页</button><button id="undo">回读暂存</button><button id="disk" hidden>存到本地草稿</button><button id="import">导入草稿</button><input hidden type="file" id="read" accept=".json"><button class="primary" id="export">导出 JSON</button></div></header>
+<p role="status" id="msg">切片保留输入，关页前请导出。回读后须重新视听与确认。</p>
+<div hidden id="tools" class="box"><b>保存本片草稿</b>　右键下方链接选「链接另存为」，保存到「本轮人审 / 本地草稿」。也可复制文本存为 JSON。<br><a id="download">保存草稿文件</a>　<button id="close" class="short">收起</button><textarea readonly id="json" class="wide"></textarea></div>
+<nav id="films" aria-label="选择成片"></nav>
+<article>
+<section>
+<div class="row"><h2 id="title"></h2><small id="info"></small></div>
+<p class="muted">预览可跳镜。计入看听前请先 <button id="startCheck" class="short" onclick="document.getElementById('file').click()">核验本机原片</button> 或拖入对应 MP4，路径见下方。</p><video controls playsinline disableRemotePlayback id="video" preload="metadata"></video>
+<div class="row"><b id="time"></b><small id="coverage"></small><button id="resume" class="short">从未看处续播</button></div><progress id="bar" value="0" max="1"></progress>
+<div id="shots" aria-label="跳转并播放"></div>
+<div class="box"><b id="sub"></b><div id="asr" class="muted"></div></div>
+<div class="flex"><select id="kind" aria-label="短评维度"></select><input class="grow" id="comment" placeholder="点此暂停，记录当前时码短评" maxlength="180"><button id="add">＋ 短评</button></div>
+<div id="notes"></div>
+<div class="box"><p id="hint"></p><div class="flex" id="sources"></div></div>
+<details id="finger" open><summary id="verify">核验定版</summary>
+<p class="muted">可直接预览。正式看听前点选或拖入下列原片，核对 SHA-256 后从头有声播放。跳过、静音与后台段不计。</p>
+<p id="path"></p><small id="hash"></small><br><button id="pick" class="primary">选择本机成片核验</button><input type="file" id="file" hidden accept="video/mp4,.mp4"></details>
+</section>
+<section>
+<div class="row"><h2>独立评分 <small id="count"></small></h2><div><b class="score" id="total">—</b> / 100</div></div>
+<p class="muted">填写整数、原因和问题镜。未定位时按同维短评或全片排查。</p>
+<div id="scores"></div>
+<div class="stack">
+<div class="flex"><input id="who" class="grow" maxlength="60" placeholder="本人署名或标识"><label><input type="checkbox" id="seen">实看全片</label><label><input type="checkbox" id="heard">实听全片</label></div>
+<input id="basis" maxlength="600" placeholder="核对依据及结果，例如来源、数据、源码位置">
+<label><input type="checkbox" id="fact">已核对本版关键事实，未发现待纠正的事实错误</label>
+<label><input type="checkbox" id="signed"><span id="statement"></span>，由本人独立打分</label>
+</div>
+<div class="box warm" id="result" aria-live="polite"><p id="status"></p><p id="missing"></p></div>
+<div id="work"></div>
+<small>85 分起，且所有核验完成，才标记草稿达标。返工只生成建议，改片后须重审。</small>
+</section>
+</article>
+<footer class="muted">核验失败时可保留草稿，不能判达标。听写差异只供复听，播放器进度不能证明本人实际看听。</footer>
+</main>
+<script>/*规则*/
+const data=/*数据*/;
+/*交互*/</script></html>
